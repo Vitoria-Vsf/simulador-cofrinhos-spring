@@ -15,3 +15,10 @@ Projeto desenvolvido para o desafio de Padrões de Projeto (Design Patterns) com
 ## Endpoints da API
 * **`POST /cofrinhos`**: Cria um novo cofrinho aplicando a estratégia escolhida (`rendimentoCdiStrategy` ou `rendimentoDolarStrategy`).
 * **`GET /cofrinhos`**: Lista todos os cofrinhos cadastrados.
+
+
+## Protótipo Interativo (Frontend)
+Acesse a simulação visual dos cofrinhos (Itaú, Avenue e dinheiro físico) rodando online:
+🔗 [Simulador de Cofrinhos - Lovable](https://four-piggy-choco-coin.lovable.app)
+
+
