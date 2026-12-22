@@ -1,5 +1,12 @@
 package one.digitalinnovation.cofrinhos.service;
 
-public interface RendimentoStrategy {
-    double calcularRendimento(double valor);
+import org.springframework.stereotype.Component;
+
+@Component
+public class RendimentoCdiStrategy implements RendimentoStrategy {
+
+    @Override
+    public double calcularRendimento(double valor) {
+        return valor * 0.01;
+    }
 }
